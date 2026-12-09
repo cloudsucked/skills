@@ -1,5 +1,5 @@
 ---
-name: cf-zero-trust-best-practices
+name: cf1-best-practices
 description: >-
   Audit, design, harden, rename, and deploy Cloudflare Zero Trust (Cloudflare
   One) configurations against codified best practices verified against current
@@ -71,18 +71,18 @@ Run [scripts/zt-audit.py](./scripts/zt-audit.py) (zero external dependencies; Py
 
 ```bash
 # Full Zero Trust audit using cf CLI (default profile)
-./cf-zero-trust-best-practices/scripts/zt-audit.py --account-id <ACCOUNT_ID>
+./cf1-best-practices/scripts/zt-audit.py --account-id <ACCOUNT_ID>
 
 # Full audit using a named cf CLI profile
-./cf-zero-trust-best-practices/scripts/zt-audit.py --account-id <ACCOUNT_ID> --profile <PROFILE>
+./cf1-best-practices/scripts/zt-audit.py --account-id <ACCOUNT_ID> --profile <PROFILE>
 
 # Direct Client v4 REST API mode (when cf CLI is not installed)
-CLOUDFLARE_API_TOKEN="<TOKEN>" ./cf-zero-trust-best-practices/scripts/zt-audit.py \
+CLOUDFLARE_API_TOKEN="<TOKEN>" ./cf1-best-practices/scripts/zt-audit.py \
   --mode api --account-id <ACCOUNT_ID>
 
 # Audit specific sections or emit machine-readable JSON
-./cf-zero-trust-best-practices/scripts/zt-audit.py --account-id <ACCOUNT_ID> --sections gateway-settings,gateway-rules
-./cf-zero-trust-best-practices/scripts/zt-audit.py --account-id <ACCOUNT_ID> --json
+./cf1-best-practices/scripts/zt-audit.py --account-id <ACCOUNT_ID> --sections gateway-settings,gateway-rules
+./cf1-best-practices/scripts/zt-audit.py --account-id <ACCOUNT_ID> --json
 ```
 
 ---

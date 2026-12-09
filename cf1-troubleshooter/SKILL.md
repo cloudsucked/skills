@@ -1,5 +1,5 @@
 ---
-name: cf-zero-trust-troubleshooter
+name: cf1-troubleshooter
 description: >-
   Troubleshoot Cloudflare Zero Trust (WARP, Gateway DNS/HTTP/Network, Network
   Sessions, TLS/certificate errors, Access, Device Posture, DEX, and BISO)
@@ -82,10 +82,10 @@ command -v cf
 Run [investigate-user.sh](./scripts/investigate-user.sh). It **automatically detects** whether `cf` CLI is installed and falls back seamlessly to the **Cloudflare Client v4 REST API** (`curl` + `CLOUDFLARE_API_TOKEN`) when `cf` is absent (or when `CF_MODE=api` is set):
 ```bash
 # Uses cf CLI if installed, otherwise uses CLOUDFLARE_API_TOKEN against Client v4 API
-./.agents/skills/cf-zero-trust-troubleshooter/scripts/investigate-user.sh <user_email> [account_id] [hours]
+./.agents/skills/cf1-troubleshooter/scripts/investigate-user.sh <user_email> [account_id] [hours]
 
 # Force direct REST API mode even if cf is installed
-CF_MODE=api CLOUDFLARE_API_TOKEN="<TOKEN>" ./.agents/skills/cf-zero-trust-troubleshooter/scripts/investigate-user.sh <user_email> [account_id] [hours]
+CF_MODE=api CLOUDFLARE_API_TOKEN="<TOKEN>" ./.agents/skills/cf1-troubleshooter/scripts/investigate-user.sh <user_email> [account_id] [hours]
 ```
 
 ---
